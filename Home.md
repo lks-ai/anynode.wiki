@@ -15,9 +15,9 @@ Hey there! Welcome to the AnyNode Wiki, your go-to resource for everything relat
 
 ## Getting Started
 
-New to AnyNode? No problem! This section will guide you through the basics of what AnyNode is, how it works, and what you can do with it. 
+New to AnyNode? No problem! [This section](Introduction) will guide you through the basics of what AnyNode is, how it works, and what you can do with it. 
 
-- [**Introduction**](Introduction): Discover the core concepts of AnyNode and how it fits into the ComfyUI ecosystem.
+- **Introduction**: Discover the core concepts of AnyNode and how it fits into the ComfyUI ecosystem.
 - **Key Features**: Learn about the unique features that make AnyNode so powerful and flexible.
 - **Use Cases**: Explore a variety of scenarios where AnyNode can be applied to enhance your projects.
 
