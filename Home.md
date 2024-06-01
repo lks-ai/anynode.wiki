@@ -1,4 +1,4 @@
-# Welcome to the AnyNode Wiki
+# Welcome to the AnyNode :mushroom: Wiki
 
 Hey there! Welcome to the AnyNode Wiki, your go-to resource for everything related to AnyNode. Whether you're just getting started or looking to dive into advanced features, we've got you covered. AnyNode is here to supercharge your ComfyUI experience by letting you generate custom nodes based on your own prompts using powerful Language Learning Models (LLMs). Let's get you up and running!
 
