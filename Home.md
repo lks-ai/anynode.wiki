@@ -13,7 +13,7 @@ Hey there! Welcome to the AnyNode Wiki, your go-to resource for everything relat
 7. [Community and Support](#community-and-support)
 8. [FAQ](#faq)
 
-## Getting Started
+## What is AnyNode?
 
 New to AnyNode? No problem! [This section](Introduction) will guide you through the basics of what AnyNode is, how it works, and what you can do with it. 
 
@@ -23,7 +23,7 @@ New to AnyNode? No problem! [This section](Introduction) will guide you through 
 
 ## Installation
 
-Let's get AnyNode set up on your system.
+Let's get AnyNode set up on your system. [This section](Installation) will 
 
 - **Requirements**: Check out the necessary software and dependencies.
 - **Step-by-Step Installation**: Follow detailed instructions to get AnyNode installed.
@@ -42,16 +42,8 @@ Ready to start using AnyNode? Here's how.
 Take your AnyNode skills to the next level.
 
 - **Function Registry**: How to use the function registry to store and retrieve functions.
-- **Custom LLM Integration**: Integrate AnyNode with different LLMs like Google Gemini, OpenAI, and more.
+- **Coding LLM Integration**: Use AnyNode with different Local LLMs Mistral, CodeQwen, and more!
 - **Debugging and Error Handling**: Techniques for troubleshooting and handling errors effectively.
-
-## Integrations
-
-Expand AnyNode's functionality with these integrations.
-
-- **ComfyUI Integration**: Detailed guide on integrating AnyNode with ComfyUI.
-- **Using External Libraries**: How to import and use external libraries within AnyNode.
-- **Automation and Workflow**: Automate complex workflows using AnyNode.
 
 ## Contributing
 
@@ -63,11 +55,11 @@ Want to help make AnyNode even better? Here's how.
 
 ## Community and Support
 
-Join the AnyNode community and find support.
+[Join the AnyNode community](https://discord.gg/EbFnSEnb8Z) and find support.
 
 - **Community Events**: Information on our weekly events and how to participate.
-- **Discord Channel**: Hang out with other AnyNode enthusiasts in our Discord channel.
-- **Bug Reports and Feature Requests**: How to report bugs and request new features.
+- **Live Streams and Chat**: Hang out with other AnyNode enthusiasts in our Discord channel.
+- **Bug Reports and Feature Requests**: Get some help.
 
 ## FAQ
 
