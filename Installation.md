@@ -69,4 +69,9 @@ Ensure you have:
 - **ComfyUI Integration**: Ensure AnyNode is correctly placed in the `ComfyUI/custom_nodes` directory.
 - **Restarting**: Always restart ComfyUI after making changes.
 
+#### Easy Fixes for Common Mistakes
+Here is a growing list of common mistakes that users have had which are understandable and easy to fix. Each fix is linked to the issue with the problem and resolution clearly defined.
+- [Formatting for the `server` input on AnyNode Local LLM](https://github.com/lks-ai/anynode/issues/14)
+
+
 For detailed instructions and troubleshooting, refer to the [README](https://github.com/lks-ai/anynode).
