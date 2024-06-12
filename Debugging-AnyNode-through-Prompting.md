@@ -1,6 +1,8 @@
 **Troubleshooting LLMs: Getting the Desired Output**
 
-When dealing with LLMs that don't behave as expected, there are several strategies to help you get the desired output.
+https://github.com/lks-ai/anynode/assets/163685473/e89513db-2eb8-4562-a696-3d247327ec98
+
+When dealing with LLMs that don't code as expected, there are several strategies to help you get the desired function output.
 
 **1. Benchmarking and Reinforcement**
 
